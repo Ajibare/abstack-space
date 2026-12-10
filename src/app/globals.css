@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-ink antialiased;
+}
+
+* {
+  border-color: theme('colors.border');
+}
+
+input,
+select,
+textarea {
+  @apply text-ink;
+}
